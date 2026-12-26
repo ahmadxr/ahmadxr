@@ -14,10 +14,8 @@ I'm an AI and data engineer who likes building systems with AI, data pipelines a
 
 ## Projects
 
-- **Machine learning pipeline.** My capstone at the Digital Egypt Pioneers Initiative (DEPI). I ran a model inside a working data pipeline, from data prep to deployment.
 - **[Shelf Shock](https://github.com/ahmadxr/shelf-shock).** A Python, PostgreSQL and Power BI project on how the dollar moves food prices in Egypt. When the dollar goes up 20%, food goes up about 11% within six months (range 6% to 18%). You can try your own number in the [Excel file or Power BI dashboard](https://github.com/ahmadxr/shelf-shock#what-if-the-dollar-goes-up).
 - **[Bricks vs. Inflation](https://github.com/ahmadxr/bricks-vs-inflation).** A Python, PostgreSQL and dbt pipeline that checks whether apartment prices in six new Cairo cities beat inflation. None clearly did. You can see each city in the [Power BI dashboard](https://app.powerbi.com/view?r=eyJrIjoiMjE0MTlhMDQtNDE0Mi00ZWM5LThmZTEtM2JkMGFiYzY0MjIwIiwidCI6ImNmNzIyMWNkLTNiYzYtNDEwMS04NzYyLTU0ZjQ0ZjNiYzg5YSIsImMiOjl9&pageName=verdicts).
-- **[Data Engineering Zoomcamp](https://github.com/ahmadxr/data-engineering-zoomcamp).** My 2026 coursework on Docker, orchestration, BigQuery, dbt and batch processing.
 
 ## Experience
 
